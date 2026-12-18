@@ -1,2 +1,2 @@
 # shopping_request_seperator
-Uses AWS Bedrock to break down items and speed from shipping requests
+Uses AWS Bedrock to break down items and what kind of shipping each shipping ticket requests.
